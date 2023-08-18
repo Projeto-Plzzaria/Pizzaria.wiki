@@ -1,3 +1,5 @@
 Welcome to the Pizzaria wiki!
+
 MODELO CONCEITUAL:
+
 ![994cd1fe4ecd4c73fb052dd9d49b5a8f66fa6e6088a780a1379a477cf9a524a6QzpcVXNlcnNcTmljb2xhc1xBcHBEYXRhXFJvYW1pbmdcRGluZ1RhbGtcMjI5MTkxMzMwMl92MlxJbWFnZUZpbGVzXDE2OTIzNjMwMDM0ODNfNTk0M0ZEREEtMDVGNi00NjBhLUI3Q0YtOTBGODU1NzAyNzRBLnBuZw==](https://github.com/Projeto-Plzzaria/Pizzaria/assets/102185311/1cf4f86c-c5fc-4e55-8b7c-a1c4dcb561e5)
